@@ -14,6 +14,7 @@ Senior Full-Stack & DevOps Engineer based in Bellinzona, Switzerland 🇨🇭
  
 - [**ha-amb-bellinzona**](https://github.com/uschti/ha-amb-bellinzona): Home Assistant integration for the dynamic electricity tariff of AMB Bellinzona, available in the Home Assistant Marketplace. Built with the utility's consent, with ≥95% test coverage enforced in CI.
 - [**python-amb-bellinzona**](https://github.com/uschti/python-amb-bellinzona): async Python client for the AMB tariff API, published on PyPI.
+- [**claude-skills**](https://github.com/uschti/claude-skills): Claude Code plugin marketplace; first skill opens a PR, has it reviewed by a fresh AI agent, fixes findings and merges on green checks
 - [**le-godaddy-dns-docker**](https://github.com/uschti/le-godaddy-dns-docker): Let's Encrypt certificate renewal through GoDaddy DNS, packaged as a Docker container.
  
 #### 🧰 Toolbox
@@ -22,7 +23,7 @@ Senior Full-Stack & DevOps Engineer based in Bellinzona, Switzerland 🇨🇭
  
 Also: Oracle · Helm · PKI/TLS · Keycloak (OAuth2/OIDC/SAML) · eSIM (GSMA RSP) · ESPHome/ESP32 · Home Assistant
  
-🤖 I use AI-assisted development (Claude Code) in my daily work.
+🤖 I use AI-assisted development (Claude Code) in my daily work, with my own reusable skills: [claude-skills](https://github.com/uschti/claude-skills)
  
 #### 🌄 Outside of code
  
